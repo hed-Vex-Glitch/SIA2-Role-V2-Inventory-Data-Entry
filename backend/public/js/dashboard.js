@@ -112,7 +112,7 @@ function displayProducts(data) {
 
         return;
     }
-
+    // TEST
     data.forEach((product) => {
         tbody.innerHTML += `
 
